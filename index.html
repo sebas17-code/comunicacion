@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#F8FAFC">
   <meta name="description" content="Proyecto académico ADSO: el rol de la comunicación asertiva en el desarrollo de software.">
-  <title>Sebastián Monsalve | Comunicación asertiva - ADSO</title>
+  <title>ADSO | Comunicación asertiva - Sebastián Monsalve y Ronald Luna</title>
 
   <!-- Google Fonts: Plus Jakarta Sans para títulos e Inter para textos. -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -213,8 +213,48 @@
     .intro-note { display: inline-flex; margin-top: 18px; color: var(--muted); font-size: 11px; font-weight: 600; }
 
     /* ================================================================
-       5. TEMÁTICA: BENTO GRID 3 x 2
+       5. TEMÁTICA: SIETE TEMAS VISTOS EN FORMACIÓN
        ================================================================ */
+    .topic-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+    .topic-card { padding: 24px; }
+    .topic-card.wide { grid-column: 1 / -1; }
+    .topic-top { display: flex; align-items: center; gap: 11px; margin-bottom: 14px; }
+    .topic-number { display: grid; width: 34px; height: 34px; flex: 0 0 auto; place-items: center; border-radius: 11px; background: #ECFDF5; color: #047857; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 12px; font-weight: 800; }
+    .topic-card h3 { margin: 0; color: var(--navy); font-size: 17px; line-height: 1.3; }
+    .topic-card > p, .topic-card .topic-description { margin: 0 0 14px; color: var(--muted); font-size: 12px; line-height: 1.7; }
+    .mini-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    .mini-item { padding: 13px; border: 1px solid var(--border); border-radius: 12px; background: #FBFDFF; }
+    .mini-item strong { display: block; margin-bottom: 4px; color: var(--navy); font-size: 12px; }
+    .mini-item p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.55; }
+    .comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .comparison-box { padding: 15px; border: 1px solid var(--border); border-radius: 12px; background: #FBFDFF; }
+    .comparison-box.subjective { border-color: #FBCFE8; background: #FFF7FB; }
+    .comparison-box.objective { border-color: #BFDBFE; background: #F5FAFF; }
+    .comparison-box h4 { margin: 0 0 8px; color: var(--navy); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; }
+    .comparison-box p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.65; }
+    .style-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 9px; }
+    .style-item { padding: 12px; border: 1px solid var(--border); border-radius: 11px; background: #FBFDFF; }
+    .style-item.highlight { border-color: #6EE7B7; background: #F0FDF4; }
+    .style-item strong { display: block; margin-bottom: 5px; color: var(--navy); font-size: 11px; }
+    .style-item p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
+    .style-note { margin-top: 11px; padding: 12px 14px; border-radius: 11px; background: var(--soft); color: #475569; font-size: 11px; line-height: 1.6; }
+    .percentage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 13px 0; }
+    .percentage-item { min-width: 0; padding: 13px 9px; border-radius: 11px; background: var(--navy); color: #fff; text-align: center; }
+    .percentage-item:nth-child(2) { background: #1E3A5F; }
+    .percentage-item:nth-child(3) { background: #047857; }
+    .percentage-item strong { display: block; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 21px; line-height: 1.2; }
+    .percentage-item span { display: block; margin-top: 4px; color: #D1FAE5; font-size: 10px; line-height: 1.4; }
+    .topic-footnote { margin: 10px 0 0 !important; padding: 10px 12px; border-left: 3px solid var(--green); border-radius: 0 9px 9px 0; background: #F0FDF4; color: #42685C !important; font-size: 10px !important; }
+    .function-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; }
+    .function-item { padding: 12px; border: 1px solid var(--border); border-radius: 11px; }
+    .function-item strong { display: block; margin-bottom: 3px; color: var(--navy); font-size: 11px; }
+    .function-item span { display: block; margin-bottom: 4px; color: var(--green-dark); font-size: 9px; font-weight: 800; text-transform: uppercase; letter-spacing: .04em; }
+    .function-item p { margin: 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
+    .model-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+    .model-box { padding: 15px; border: 1px solid var(--border); border-radius: 12px; }
+    .model-box h4 { margin: 0 0 8px; color: var(--navy); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 13px; }
+    .model-box p { margin: 0; color: var(--muted); font-size: 11px; line-height: 1.65; }
+    .benefits-heading { margin: 30px 0 16px; color: var(--navy); font-family: 'Plus Jakarta Sans', sans-serif; font-size: 19px; letter-spacing: -.03em; }
     .benefit-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
     .benefit-card { min-height: 220px; padding: 24px; transition: transform .22s ease, box-shadow .22s ease, border-color .22s ease; }
     .benefit-card:hover { transform: translateY(-5px); border-color: #A7F3D0; box-shadow: var(--shadow-hover); }
@@ -256,8 +296,16 @@
        - Cambiar href="#" por el enlace real de Drive o de la evidencia.
        - Para agregar otra persona, duplica un bloque .member-card.
        ================================================================ */
-    .team-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 17px; }
-    /* Cuatro espacios de evidencias: 4 columnas en escritorio, 2 en tablet y 1 en celular. */
+    .team-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; max-width: 1000px; }
+    .member-details { display: grid; gap: 9px; margin: 0 0 18px; padding: 14px 15px; border: 1px solid var(--border); border-radius: 12px; background: #FBFDFF; }
+    .member-details p { margin: 0; color: #475569; font-size: 11px; line-height: 1.65; }
+    .member-details strong { color: var(--navy); }
+    .evidence-group { margin-top: 30px; }
+    .evidence-group:first-of-type { margin-top: 0; }
+    .evidence-group-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 14px; }
+    .evidence-group-heading h3 { margin: 0; color: var(--navy); font-size: 17px; }
+    .evidence-group-heading span { color: var(--muted); font-size: 10px; font-weight: 700; }
+    /* Cuatro evidencias por aprendiz: 4 columnas en escritorio, 2 en tablet y 1 en celular. */
     .evidence-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 17px; }
     .evidence-card { display: flex; flex-direction: column; min-height: 250px; padding: 22px; }
     .evidence-number { display: inline-flex; align-self: flex-start; margin-bottom: 15px; padding: 5px 9px; border-radius: 999px; background: #ECFDF5; color: #047857; font-size: 9px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
@@ -317,6 +365,9 @@
       .nav-links { gap: 15px; }
       .nav-links a { font-size: 11px; }
       .benefit-grid, .team-grid, .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .mini-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .style-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .function-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .hero-panel { grid-template-columns: minmax(0, 1.2fr) minmax(190px, .8fr); }
       .orbit { width: 200px; height: 200px; }
     }
@@ -449,44 +500,142 @@
       </div>
     </section>
 
-    <!-- TEMÁTICA Y BENEFICIOS: seis tarjetas en cuadrícula Bento. -->
+    <!-- TEMÁTICA: resumen de los siete temas vistos en la formación. -->
     <section class="section" id="tematica">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">02 · Temática de formación</span>
-          <h2>Beneficios de la Comunicación Asertiva en el Software</h2>
-          <p>Aplicar una comunicación clara, respetuosa y directa fortalece cada etapa de un proyecto tecnológico.</p>
+          <h2>Lo que aprendí sobre la comunicación</h2>
         </div>
+
+        <div class="topic-grid">
+          <!-- TEMA 1: los cuatro pilares para comprender y construir mensajes. -->
+          <article class="card topic-card wide">
+            <div class="topic-top"><span class="topic-number">01</span><h3>Los cuatro pilares de la comunicación</h3></div>
+            <p>Son acciones que nos ayudan a entender mejor a los demás antes de responder o transmitir una idea.</p>
+            <div class="mini-grid">
+              <div class="mini-item"><strong>Observar</strong><p>Mirar gestos, posturas y reacciones sin juzgar de inmediato.</p></div>
+              <div class="mini-item"><strong>Escuchar</strong><p>Prestar atención a las palabras, el tono y la intención del mensaje.</p></div>
+              <div class="mini-item"><strong>Analizar</strong><p>Relacionar la información y comprender el contexto de la situación.</p></div>
+              <div class="mini-item"><strong>Percibir / experimentar</strong><p>Unir lo observado con nuestros sentidos y experiencias para responder mejor.</p></div>
+            </div>
+          </article>
+
+          <!-- TEMA 2: diferencia entre expresar una perspectiva y entregar datos. -->
+          <article class="card topic-card">
+            <div class="topic-top"><span class="topic-number">02</span><h3>Subjetivo vs. objetivo</h3></div>
+            <p>La comunicación puede expresar una experiencia personal o presentar información comprobable.</p>
+            <div class="comparison-grid">
+              <div class="comparison-box subjective">
+                <h4>Subjetivo · Yo</h4>
+                <p>Incluye emociones, opiniones, creencias y puntos de vista. Es personal y puede variar según quien habla. Ejemplo: “Me parece que esta solución es mejor”.</p>
+              </div>
+              <div class="comparison-box objective">
+                <h4>Objetivo · Hechos</h4>
+                <p>Presenta datos verificables sin añadir opiniones. Busca ser neutral. Ejemplo: “El sistema registró 25 pedidos hoy”.</p>
+              </div>
+            </div>
+            <p class="topic-footnote">En ADSO usamos información objetiva en requisitos, reportes y documentación, y comunicación subjetiva cuando compartimos opiniones o propuestas.</p>
+          </article>
+
+          <!-- TEMA 3: el significado se construye entre las personas y su contexto. -->
+          <article class="card topic-card">
+            <div class="topic-top"><span class="topic-number">03</span><h3>Significado de la comunicación</h3></div>
+            <p>La palabra comunicar viene del latín <em>communicare</em>, que significa “poner en común”. Es el intercambio de mensajes entre dos o más personas con una intención.</p>
+            <p>El significado no depende solo de las palabras: también influyen el contexto, las emociones y las experiencias de quien habla y escucha. Por eso, una misma expresión puede entenderse de distintas maneras.</p>
+            <p class="topic-footnote">El ejercicio de “La Sapa Caramelo” mostró que el contexto cambia la interpretación de un mensaje.</p>
+          </article>
+
+          <!-- TEMA 4: estilos comunicativos, causas y consecuencias principales. -->
+          <article class="card topic-card wide">
+            <div class="topic-top"><span class="topic-number">04</span><h3>Tipos y estilos de comunicación</h3></div>
+            <p>Los estilos muestran la actitud con la que expresamos lo que pensamos y nos relacionamos con otras personas.</p>
+            <div class="style-grid">
+              <div class="style-item"><strong>Agresivo</strong><p>Impone el propio punto de vista y puede generar conflictos o lastimar a los demás.</p></div>
+              <div class="style-item"><strong>Pasivo</strong><p>Calla opiniones y necesidades para evitar problemas; puede acumular frustración.</p></div>
+              <div class="style-item"><strong>Pasivo-agresivo</strong><p>Expresa molestia indirectamente mediante sarcasmo, burlas o indirectas.</p></div>
+              <div class="style-item"><strong>Agresivo-pasivo</strong><p>Reacciona impulsivamente y luego puede sentir culpa o arrepentimiento.</p></div>
+              <div class="style-item highlight"><strong>Asertivo</strong><p>Expresa ideas y límites con claridad y firmeza, respetando los derechos de los demás.</p></div>
+            </div>
+            <p class="style-note"><strong>Para diferenciarlos:</strong> forma es el medio o formato (oral, escrito o gráfico); tipo es el canal o alcance (verbal, no verbal, interpersonal o masivo); estilo es la actitud (pasiva, agresiva o asertiva).</p>
+          </article>
+
+          <!-- TEMA 5: componentes de la comunicación no verbal y referencia 7-38-55. -->
+          <article class="card topic-card">
+            <div class="topic-top"><span class="topic-number">05</span><h3>Comunicación no verbal (CNV)</h3></div>
+            <p>Es lo que transmitimos sin depender de las palabras. Incluye expresiones faciales, gestos, postura, tono de voz y uso del espacio.</p>
+            <div class="percentage-grid" aria-label="Referencia 7-38-55 de Mehrabian">
+              <div class="percentage-item"><strong>7%</strong><span>Palabras<br>verbal</span></div>
+              <div class="percentage-item"><strong>38%</strong><span>Voz<br>paralingüística</span></div>
+              <div class="percentage-item"><strong>55%</strong><span>Gestos y cuerpo<br>kinésica</span></div>
+            </div>
+            <p><strong>Kinésica:</strong> gestos, mirada y postura. <strong>Paralingüística:</strong> tono, volumen, ritmo y silencios. <strong>Proxémica:</strong> distancia y espacio entre personas.</p>
+            <p class="topic-footnote">La referencia 7-38-55 de Mehrabian se relaciona con la expresión de emociones y actitudes, no con todos los mensajes. La proxémica también es CNV, pero no forma parte de esos porcentajes.</p>
+          </article>
+
+          <!-- TEMA 6: las seis funciones de Jakobson y el elemento que destaca cada una. -->
+          <article class="card topic-card">
+            <div class="topic-top"><span class="topic-number">06</span><h3>Funciones del lenguaje · Roman Jakobson</h3></div>
+            <p>Según la intención del mensaje, puede predominar una de estas seis funciones:</p>
+            <div class="function-grid">
+              <div class="function-item"><strong>Referencial</strong><span>Contexto</span><p>Informa hechos: “La entrega vence hoy”.</p></div>
+              <div class="function-item"><strong>Emotiva</strong><span>Emisor</span><p>Expresa sentimientos: “Estoy feliz”.</p></div>
+              <div class="function-item"><strong>Apelativa</strong><span>Receptor</span><p>Busca una respuesta: “Envía el archivo”.</p></div>
+              <div class="function-item"><strong>Fática</strong><span>Canal</span><p>Comprueba el contacto: “¿Me escuchas?”.</p></div>
+              <div class="function-item"><strong>Metalingüística</strong><span>Código</span><p>Aclara el lenguaje: “¿Qué significa API?”.</p></div>
+              <div class="function-item"><strong>Poética</strong><span>Mensaje</span><p>Cuida la forma: metáforas y juegos de palabras.</p></div>
+            </div>
+          </article>
+
+          <!-- TEMA 7: comparación breve de los modelos de comunicación. -->
+          <article class="card topic-card wide">
+            <div class="topic-top"><span class="topic-number">07</span><h3>Modelo tradicional vs. modelo de Jakobson</h3></div>
+            <div class="model-grid">
+              <div class="model-box">
+                <h4>Modelo tradicional · Aristóteles / Shannon y Weaver</h4>
+                <p>Explica la comunicación como un proceso principalmente lineal: emisor, mensaje y receptor. En el modelo técnico se consideran también el canal, el ruido y la transmisión de la señal.</p>
+              </div>
+              <div class="model-box">
+                <h4>Modelo de Roman Jakobson</h4>
+                <p>Incluye emisor, receptor, mensaje, contexto, código y canal. Se enfoca en cómo estos elementos dan sentido al mensaje y se relacionan con seis funciones del lenguaje.</p>
+              </div>
+            </div>
+            <p class="topic-footnote">La diferencia principal es que el modelo tradicional ayuda a entender la transmisión del mensaje y sus interferencias, mientras Jakobson explica también la intención y la función del lenguaje.</p>
+          </article>
+        </div>
+
+        <!-- Se conservan los beneficios del tema central, aplicados al trabajo en software. -->
+        <h3 class="benefits-heading">¿Cómo se aplica la comunicación asertiva al desarrollo de software?</h3>
         <div class="benefit-grid">
           <article class="card benefit-card">
             <div class="benefit-icon"><svg class="icon"><use href="#i-checklist"></use></svg></div>
-            <h3>Claridad en la especificación de requisitos</h3>
-            <p>Permite que el equipo comprenda las necesidades del usuario y los objetivos del sistema, evitando errores y retrabajos.</p>
+            <h3>Claridad en los requisitos</h3>
+            <p>Ayuda a comprender las necesidades del usuario y evita errores o retrabajos.</p>
           </article>
           <article class="card benefit-card">
             <div class="benefit-icon blue"><svg class="icon"><use href="#i-users"></use></svg></div>
             <h3>Colaboración efectiva</h3>
-            <p>Promueve un ambiente de confianza donde cada integrante puede expresar sus ideas y aportar soluciones.</p>
+            <p>Permite que todos compartan ideas y aporten soluciones en un ambiente de respeto.</p>
           </article>
           <article class="card benefit-card">
             <div class="benefit-icon dark"><svg class="icon"><use href="#i-handshake"></use></svg></div>
             <h3>Resolución de conflictos</h3>
-            <p>Facilita el diálogo ante los desacuerdos y ayuda a encontrar soluciones respetuosas y mutuamente satisfactorias.</p>
+            <p>Facilita el diálogo y la búsqueda de acuerdos cuando existen desacuerdos.</p>
           </article>
           <article class="card benefit-card">
             <div class="benefit-icon blue"><svg class="icon"><use href="#i-refresh"></use></svg></div>
             <h3>Feedback constructivo</h3>
-            <p>Permite dar y recibir retroalimentación útil para aprender, corregir y mejorar continuamente el producto.</p>
+            <p>Ayuda a recibir recomendaciones, corregir errores y mejorar continuamente.</p>
           </article>
           <article class="card benefit-card">
             <div class="benefit-icon"><svg class="icon"><use href="#i-message"></use></svg></div>
             <h3>Relación con clientes</h3>
-            <p>Ayuda a comprender las necesidades, gestionar expectativas y mantener una relación transparente con los clientes.</p>
+            <p>Permite entender necesidades, aclarar expectativas y generar confianza.</p>
           </article>
           <article class="card benefit-card">
             <div class="benefit-icon dark"><svg class="icon"><use href="#i-calendar"></use></svg></div>
-            <h3>Negociación de plazos y recursos</h3>
-            <p>Facilita acuerdos realistas sobre tiempos, prioridades y recursos con clientes, compañeros y líderes del proyecto.</p>
+            <h3>Plazos y recursos</h3>
+            <p>Facilita negociar tiempos, prioridades y recursos de manera realista.</p>
           </article>
         </div>
       </div>
@@ -528,19 +677,18 @@
       </div>
     </section>
 
-    <!-- PERFIL INDIVIDUAL: un solo aprendiz participa en esta entrega. -->
+    <!-- PERFILES DE LOS APRENDICES: cada tarjeta contiene descripción, rol, fortalezas y reflexión individual. -->
     <section class="section" id="equipo">
       <div class="container">
         <div class="section-heading">
-          <span class="eyebrow">04 · Aprendiz</span>
-          <h2>Sobre mí y mis aprendizajes</h2>
-          <p>Una presentación personal y la reflexión sobre lo que me dejó la competencia de Comunicaciones.</p>
+          <span class="eyebrow">04 · Integrantes</span>
+          <h2>Nuestro equipo y aprendizajes</h2>
         </div>
 
-        <div class="team-grid" style="grid-template-columns: minmax(0, 560px);">
+        <div class="team-grid">
+          <!-- PERFIL 1: Sebastián Monsalve. Puedes reemplazar SM por una fotografía si lo deseas. -->
           <article class="card member-card">
             <div class="member-top">
-              <!-- Puedes cambiar SM por una foto: reemplaza este div por <img class="avatar-photo" src="mi-foto.jpg" alt="Foto de Sebastián Monsalve"> -->
               <div class="avatar" aria-label="Iniciales de Sebastián Monsalve">SM</div>
               <div>
                 <h3 class="member-name">Sebastián Monsalve</h3>
@@ -548,57 +696,135 @@
               </div>
             </div>
             <p class="member-description">Soy estudiante de Tecnología en Análisis y Desarrollo de Software. Me interesa aprender sobre tecnología y desarrollar soluciones que puedan ser útiles para otras personas. Durante mi formación busco fortalecer mis conocimientos técnicos y también mejorar la forma en que expreso mis ideas, escucho a los demás y trabajo en equipo.</p>
+            <div class="member-details">
+              <p><strong>Rol en el equipo:</strong> Aprendiz tecnólogo en Análisis y Desarrollo de Software.</p>
+              <p><strong>Fortalezas:</strong> Interés por aprender, disposición para trabajar en equipo, creatividad y compromiso con mi formación.</p>
+            </div>
             <div class="learning-box">
               <div class="learning-title"><svg class="icon"><use href="#i-lightbulb"></use></svg> Reflexión final de aprendizaje del trimestre</div>
               <p>Al finalizar este trimestre, me queda claro que saber comunicarme es necesario en cualquier área, pero especialmente en el desarrollo de software. Aprendí que no basta con tener una idea o encontrar una solución técnica; también debo saber explicarla, escuchar las recomendaciones y entender lo que necesitan las otras personas. Reconocí la diferencia entre la comunicación pasiva, agresiva y asertiva, y comprendí que expresar mis opiniones con respeto ayuda a evitar conflictos y a trabajar mejor con los demás. También aprendí que la escucha activa y la retroalimentación sirven para corregir errores y mejorar. Me llevo el compromiso de aplicar estos aprendizajes en mis proyectos, en mi vida diaria y en mi futuro trabajo como tecnólogo.</p>
             </div>
-            <a class="evidence-button" href="#evidencias" aria-label="Ir a las cuatro evidencias de Sebastián Monsalve">Ver mis evidencias <svg class="icon"><use href="#i-external"></use></svg></a>
+            <a class="evidence-button" href="#evidencias-sebastian" aria-label="Ver las evidencias de Sebastián Monsalve">Ver mis evidencias <svg class="icon"><use href="#i-external"></use></svg></a>
+          </article>
+
+          <!-- PERFIL 2: Ronald Fernando Luna Vidarte. Edita los datos si él desea personalizarlos. -->
+          <article class="card member-card">
+            <div class="member-top">
+              <div class="avatar" aria-label="Iniciales de Ronald Fernando Luna Vidarte">RL</div>
+              <div>
+                <h3 class="member-name">Ronald Fernando Luna Vidarte</h3>
+                <p class="member-role">Aprendiz ADSO</p>
+              </div>
+            </div>
+            <p class="member-description">Soy aprendiz del programa Tecnólogo en Análisis y Desarrollo de Software. Me interesa el desarrollo de soluciones tecnológicas, el trabajo en equipo y el aprendizaje continuo. Durante esta formación fortalecí mis habilidades de comunicación, especialmente la escucha activa, el respeto por las opiniones de los demás y la expresión clara de mis ideas.</p>
+            <div class="member-details">
+              <p><strong>Rol en el equipo:</strong> Aprendiz tecnólogo en Análisis y Desarrollo de Software.</p>
+              <p><strong>Fortalezas:</strong> Responsabilidad, interés por aprender, trabajo en equipo, creatividad y disposición para resolver problemas.</p>
+            </div>
+            <div class="learning-box">
+              <div class="learning-title"><svg class="icon"><use href="#i-lightbulb"></use></svg> Reflexión final de aprendizaje del trimestre</div>
+              <p>Al finalizar este trimestre, aprendí que la comunicación es una competencia muy importante no solo para la vida personal, sino también para el desempeño profesional. Como aprendiz de Análisis y Desarrollo de Software, entendí que un proyecto no depende solamente de saber programar o diseñar sistemas, sino también de saber comunicarse con el equipo, escuchar las necesidades del cliente y expresar ideas de forma clara.</p>
+              <p style="margin-top:10px">También comprendí que la comunicación asertiva me permite expresar mis opiniones sin agredir a los demás y sin quedarme callado cuando tengo algo importante que decir. Escuchar es parte esencial de comunicarse, porque ayuda a comprender mejor los problemas y a encontrar soluciones en equipo.</p>
+              <p style="margin-top:10px"><strong>Aprendizaje significativo:</strong> la comunicación asertiva me permitirá trabajar de manera más eficiente, mantener mejores relaciones con mis compañeros y clientes, resolver conflictos con respeto y contribuir al éxito de los proyectos de software en los que participe.</p>
+            </div>
+            <a class="evidence-button" href="#evidencias-ronald" aria-label="Ver las evidencias de Ronald Fernando Luna Vidarte">Ver mis evidencias <svg class="icon"><use href="#i-external"></use></svg></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- EVIDENCIAS: área común para trabajos colectivos o actividades del grupo. -->
+    <!-- EVIDENCIAS: se organizan en dos grupos para identificar a qué aprendiz pertenece cada trabajo. -->
     <section class="section" id="evidencias">
       <div class="container">
         <div class="section-heading">
           <span class="eyebrow">05 · Registro de actividades</span>
-          <h2>Mis cuatro evidencias del trimestre</h2>
+          <h2>Evidencias de los trabajos del trimestre</h2>
+
         </div>
-        <!-- CUATRO EVIDENCIAS: los títulos ya corresponden a los trabajos realizados. Reemplaza cada href="#" por el enlace de Google Drive o por la ruta del archivo correspondiente. -->
-        <div class="evidence-grid">
-          <article class="card evidence-card">
-            <span class="evidence-number">Evidencia 01</span>
-            <div class="benefit-icon"><svg class="icon"><use href="#i-book"></use></svg></div>
-            <h3>Cuento: La Sapa Caramelo</h3>
-            <p>Evidencia correspondiente al trabajo titulado “Cuento La Sapa Caramelo”.</p>
-            <!-- REEMPLAZAR href="#" por el enlace de Drive o del archivo de la primera evidencia. -->
-            <a class="evidence-button" href="https://drive.google.com/file/d/1LhsRyqriIisM1RV97L_uUdGlL-xAXExH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
-          </article>
-          <article class="card evidence-card">
-            <span class="evidence-number">Evidencia 02</span>
-            <div class="benefit-icon blue"><svg class="icon"><use href="#i-message"></use></svg></div>
-            <h3>Taller: Tipos de Comunicación</h3>
-            <p>Evidencia del taller realizado sobre los diferentes tipos y estilos de comunicación.</p>
-            <!-- REEMPLAZAR href="#" por el enlace de Drive o del archivo de la segunda evidencia. -->
-            <a class="evidence-button" href="https://docs.google.com/document/d/1fQhRffrdLWJ52TBPSFFg4UlnSPlaoVdp/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
-          </article>
-          <article class="card evidence-card">
-            <span class="evidence-number">Evidencia 03</span>
-            <div class="benefit-icon dark"><svg class="icon"><use href="#i-users"></use></svg></div>
-            <h3>Presentación: Funciones del Lenguaje</h3>
-            <p>Evidencia de la presentación académica sobre las funciones del lenguaje.</p>
-            <!-- REEMPLAZAR href="#" por el enlace de Drive o del archivo de la tercera evidencia. -->
-            <a class="evidence-button" href="https://canva.link/cqku2ascg6h36wa" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
-          </article>
-          <article class="card evidence-card">
-            <span class="evidence-number">Evidencia 04</span>
-            <div class="benefit-icon"><svg class="icon"><use href="#i-checklist"></use></svg></div>
-            <h3>Investigación: Comunicación No Verbal</h3>
-            <p>Evidencia del trabajo de investigación sobre la comunicación no verbal.</p>
-            <!-- REEMPLAZAR href="#" por el enlace de Drive o del archivo de la cuarta evidencia. -->
-            <a class="evidence-button" href="https://docs.google.com/document/d/1D7oSXomdxcjK513gFhRLlIgkWcHXswmh/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
-          </article>
+
+        <!-- CUATRO EVIDENCIAS DE SEBASTIÁN: reemplaza cada href="#" por el enlace real de Drive. -->
+        <div class="evidence-group" id="evidencias-sebastian">
+          <div class="evidence-group-heading">
+            <h3>Evidencias · Sebastián Monsalve</h3>
+            <span>4 trabajos</span>
+          </div>
+          <div class="evidence-grid">
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 01</span>
+              <div class="benefit-icon"><svg class="icon"><use href="#i-book"></use></svg></div>
+              <h3>Cuento: La Sapa Caramelo</h3>
+              <p>Trabajo de creación y comprensión del cuento realizado durante la formación.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Cuento La Sapa Caramelo. -->
+              <a class="evidence-button" href="https://drive.google.com/file/d/1LhsRyqriIisM1RV97L_uUdGlL-xAXExH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 02</span>
+              <div class="benefit-icon blue"><svg class="icon"><use href="#i-message"></use></svg></div>
+              <h3>Taller: Tipos de Comunicación</h3>
+              <p>Actividad sobre los diferentes tipos y estilos de comunicación y su aplicación en distintas situaciones.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Taller Tipos de Comunicación. -->
+              <a class="evidence-button" href="https://docs.google.com/document/d/1fQhRffrdLWJ52TBPSFFg4UlnSPlaoVdp/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 03</span>
+              <div class="benefit-icon dark"><svg class="icon"><use href="#i-users"></use></svg></div>
+              <h3>Presentación: Funciones del Lenguaje</h3>
+              <p>Presentación académica sobre las funciones del lenguaje y la intención de los mensajes.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Presentación Funciones del Lenguaje. -->
+              <a class="evidence-button" href="https://canva.link/cqku2ascg6h36wa" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 04</span>
+              <div class="benefit-icon"><svg class="icon"><use href="#i-checklist"></use></svg></div>
+              <h3>Investigación: Comunicación No Verbal</h3>
+              <p>Investigación sobre los gestos, expresiones, posturas y otros elementos de la comunicación no verbal.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Investigación Comunicación No Verbal. -->
+              <a class="evidence-button" href="https://docs.google.com/document/d/1D7oSXomdxcjK513gFhRLlIgkWcHXswmh/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+          </div>
+        </div>
+
+        <!-- CUATRO EVIDENCIAS DE RONALD: los enlaces fueron proporcionados y ya están conectados. -->
+        <div class="evidence-group" id="evidencias-ronald">
+          <div class="evidence-group-heading">
+            <h3>Evidencias · Ronald Fernando Luna Vidarte</h3>
+            <span>4 trabajos</span>
+          </div>
+          <div class="evidence-grid">
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 01</span>
+              <div class="benefit-icon"><svg class="icon"><use href="#i-book"></use></svg></div>
+              <h3>Cuento: La Sapa Caramelo</h3>
+              <p>Trabajo de creación y comprensión del cuento realizado durante la formación.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Cuento La Sapa Caramelo. -->
+              <a class="evidence-button" href="https://docs.google.com/document/d/19R3Vs8JEsLU0MVa1KGjcD1RmS47HWhtr/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 02</span>
+              <div class="benefit-icon blue"><svg class="icon"><use href="#i-message"></use></svg></div>
+              <h3>Taller: Tipos de Comunicación</h3>
+              <p>Actividad sobre los diferentes tipos y estilos de comunicación y su aplicación en distintas situaciones.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Taller Tipos de Comunicación. -->
+              <a class="evidence-button" href="https://docs.google.com/document/d/15hI_WrU4VazM_oHcdkpLg5xEN4XfEmIv/edit?usp=sharing&ouid=105498649828910785128&rtpof=true&sd=true" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 03</span>
+              <div class="benefit-icon dark"><svg class="icon"><use href="#i-users"></use></svg></div>
+              <h3>Presentación: Funciones del Lenguaje</h3>
+              <p>Presentación académica sobre las funciones del lenguaje y la intención de los mensajes.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Presentación Funciones del Lenguaje. -->
+              <a class="evidence-button" href="https://drive.google.com/file/d/1TGYnD7DVDy9r-DlHLvIXB6JsdewrmRjp/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+            <article class="card evidence-card">
+              <span class="evidence-number">Evidencia 04</span>
+              <div class="benefit-icon"><svg class="icon"><use href="#i-checklist"></use></svg></div>
+              <h3>Investigación: Comunicación No Verbal</h3>
+              <p>Investigación sobre los gestos, expresiones, posturas y otros elementos de la comunicación no verbal.</p>
+              <!-- REEMPLAZAR # por el enlace de Drive de Sebastián: Investigación Comunicación No Verbal. -->
+              <a class="evidence-button" href="https://drive.google.com/file/d/1EPG_ACCCi3af-2MoAKOJ5toZTz29A6Ik/view?usp=sharing" target="_blank" rel="noopener noreferrer">Ver evidencia <svg class="icon"><use href="#i-external"></use></svg></a>
+            </article>
+          </div>
+          </div>
         </div>
       </div>
     </section>
@@ -610,7 +836,7 @@
           <div>
             <span class="eyebrow">Para llevar al entorno profesional</span>
             <h3>La tecnología conecta sistemas; la comunicación conecta personas.</h3>
-            <p>Concluyo que la comunicación asertiva es una habilidad esencial para mi formación como tecnólogo. Me permite expresar mis ideas, comprender a los usuarios, colaborar con otras personas y afrontar los desafíos del desarrollo de software con respeto y responsabilidad.</p>
+            <p>Concluimos que la comunicación asertiva es una habilidad esencial para nuestra formación como tecnólogos. Nos permite expresar ideas, comprender a los usuarios, colaborar con otras personas y afrontar los desafíos del desarrollo de software con respeto y responsabilidad.</p>
           </div>
           <div class="closing-icon" aria-hidden="true"><svg class="icon"><use href="#i-sparkles"></use></svg></div>
         </div>
